@@ -10,16 +10,16 @@
         "ASML",
         "AMAT",
         "AVGO",
-        "COHR",
-        "MU"
+        "MU",
+        "HON"
       ],
       "downstream": [
         "MSFT",
         "META",
         "GOOGL",
         "AMZN",
-        "TSLA",
-        "DELL"
+        "ORCL",
+        "TSLA"
       ]
     },
     {
@@ -30,17 +30,17 @@
       "upstream": [
         "TSM",
         "QCOM",
-        "AVGO",
         "HON",
-        "SKYH"
+        "AVGO",
+        "SWKS"
       ],
       "downstream": [
         "GOOG",
         "AMZN",
-        "T",
-        "VZ",
         "META",
-        "MSFT"
+        "MSFT",
+        "T",
+        "VZ"
       ]
     },
     {
@@ -52,8 +52,8 @@
         "ASML",
         "AMAT",
         "LRCX",
-        "TOELY",
         "ENTG",
+        "TOELY",
         "KLIC"
       ],
       "downstream": [
@@ -61,7 +61,7 @@
         "AAPL",
         "AMZN",
         "MSFT",
-        "GOOGL",
+        "DELL",
         "QCOM"
       ]
     },
@@ -74,16 +74,15 @@
         "CDNS",
         "SNPS",
         "MSFT",
-        "ANSS",
-        "IBM"
+        "GOOGL",
+        "ANSS"
       ],
       "downstream": [
-        "AAPL",
         "QCOM",
+        "AAPL",
         "NVDA",
-        "MEDI",
-        "AMZN",
-        "INTC"
+        "MRVL",
+        "AMZN"
       ]
     },
     {
@@ -97,14 +96,15 @@
         "ARMH",
         "CDNS",
         "SNPS",
-        "AMKR"
+        "AMAT"
       ],
       "downstream": [
         "AMZN",
         "GOOGL",
-        "META",
+        "MSFT",
         "CSCO",
-        "MSFT"
+        "HPE",
+        "WDC"
       ]
     }
   ],
@@ -114,217 +114,217 @@
         {
           "ticker": "TSM",
           "name": "Taiwan Semiconductor Manufacturing Company",
-          "relationship": "Primary foundry for all NVIDIA GPU and SoC fabrication (3nm/4nm/5nm nodes)",
+          "relationship": "Primary foundry for all NVIDIA GPUs and SoCs (5nm, 4nm, 3nm nodes)",
           "criticality": "high",
-          "revenue_pct": 70
+          "revenue_pct": 20
         },
         {
           "ticker": "ASML",
           "name": "ASML Holding",
-          "relationship": "EUV lithography equipment supplier to TSMC enabling advanced node production for NVIDIA chips",
+          "relationship": "EUV lithography equipment supplier to TSMC enabling advanced node production (indirect but existential dependency)",
           "criticality": "high",
-          "revenue_pct": 10
+          "revenue_pct": 0
         },
         {
           "ticker": "AMAT",
           "name": "Applied Materials",
-          "relationship": "Semiconductor deposition and etch equipment supplier to NVIDIA's foundry partners",
+          "relationship": "Semiconductor deposition, etch, and inspection equipment supplier to NVIDIA's foundry partners",
           "criticality": "medium",
-          "revenue_pct": 5
+          "revenue_pct": 0
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom Inc.",
-          "relationship": "Supplier of custom networking ASICs and PCIe switch silicon used in NVIDIA DGX systems",
+          "relationship": "Supplier of high-speed networking ASICs and PCIe switch silicon used in NVIDIA GPU systems",
           "criticality": "medium",
-          "revenue_pct": 6
-        },
-        {
-          "ticker": "COHR",
-          "name": "Coherent Corp.",
-          "relationship": "Supplier of high-speed optical transceivers and components for NVLink and InfiniBand networking",
-          "criticality": "medium",
-          "revenue_pct": 3
+          "revenue_pct": 5
         },
         {
           "ticker": "MU",
           "name": "Micron Technology",
-          "relationship": "Supplier of HBM3/GDDR6X memory integrated into NVIDIA H100/H200/A100 and GeForce GPUs",
+          "relationship": "Supplier of HBM3/GDDR6X memory integrated into NVIDIA GPUs (alongside SK Hynix/Samsung)",
           "criticality": "high",
-          "revenue_pct": 12
+          "revenue_pct": 8
+        },
+        {
+          "ticker": "HON",
+          "name": "Honeywell International",
+          "relationship": "Supplier of advanced packaging materials and substrates used in GPU module assembly",
+          "criticality": "low",
+          "revenue_pct": 2
         }
       ],
       "downstream": [
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "relationship": "Major hyperscaler customer purchasing H100/H200/GB200 clusters for Azure AI infrastructure",
+          "relationship": "Major hyperscale data center customer purchasing H100/H200/GB200 GPUs for Azure AI cloud infrastructure",
           "criticality": "high",
           "revenue_pct": 15
         },
         {
           "ticker": "META",
           "name": "Meta Platforms Inc.",
-          "relationship": "Large-scale GPU cluster purchaser for AI training (LLaMA models) and recommendation systems",
+          "relationship": "Large-scale GPU customer for AI training (LLaMA models) and recommendation systems; committed to purchasing 350,000+ H100 GPUs",
           "criticality": "high",
           "revenue_pct": 10
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
-          "relationship": "Hyperscaler customer for data center GPU deployments across Google Cloud and internal AI workloads",
+          "relationship": "Hyperscale customer for NVIDIA GPUs across Google Cloud and internal AI research workloads",
           "criticality": "high",
-          "revenue_pct": 8
+          "revenue_pct": 10
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com Inc.",
-          "relationship": "AWS hyperscaler customer for NVIDIA GPU instances (p4, p5 families) and direct GPU procurement",
+          "relationship": "Major purchaser of NVIDIA GPUs for AWS cloud GPU instances (p4, p5 instance families)",
           "criticality": "high",
-          "revenue_pct": 8
+          "revenue_pct": 10
+        },
+        {
+          "ticker": "ORCL",
+          "name": "Oracle Corporation",
+          "relationship": "Significant cloud customer deploying NVIDIA GPU clusters for OCI AI infrastructure; signed multi-billion dollar GPU agreements",
+          "criticality": "medium",
+          "revenue_pct": 6
         },
         {
           "ticker": "TSLA",
           "name": "Tesla Inc.",
-          "relationship": "Customer for NVIDIA DRIVE Orin automotive SoCs and historical GPU cluster purchaser for AI training",
-          "criticality": "medium",
-          "revenue_pct": 3
-        },
-        {
-          "ticker": "DELL",
-          "name": "Dell Technologies",
-          "relationship": "OEM partner reselling NVIDIA-powered AI servers (PowerEdge XE series) and DGX systems to enterprises",
+          "relationship": "Customer for NVIDIA DRIVE automotive AI platform and historically large GPU buyer for Dojo/AI training (now partially displaced by in-house silicon)",
           "criticality": "medium",
           "revenue_pct": 5
         }
       ],
-      "supply_chain_summary": "NVIDIA sits at the apex of the AI compute value chain as a fabless semiconductor designer, critically dependent on TSMC for advanced-node chip fabrication and HBM memory suppliers like Micron and SK Hynix, with limited ability to diversify foundry partners in the near term. On the downstream side, NVIDIA's revenue is heavily concentrated among a small number of hyperscalers (Microsoft, Meta, Google, Amazon) who collectively account for the majority of data center GPU demand, making it both a beneficiary of and exposed to any shifts in cloud capital expenditure cycles."
+      "supply_chain_summary": "NVIDIA sits at the apex of the AI compute value chain, acting as a fabless semiconductor designer that is critically dependent on TSMC for cutting-edge chip manufacturing and on HBM memory suppliers like SK Hynix and Micron for the high-bandwidth memory essential to its H/B-series GPU architectures. On the demand side, NVIDIA's revenue is overwhelmingly driven by hyperscale cloud providers (Microsoft, Amazon, Google, Meta) racing to build out AI training and inference infrastructure, giving it extraordinary pricing power but also concentrated customer risk."
     },
     "AAPL": {
       "upstream": [
         {
           "ticker": "TSM",
           "name": "Taiwan Semiconductor Manufacturing Co.",
-          "relationship": "Primary chip fabrication partner for A-series and M-series SoCs, manufactured exclusively for Apple on leading-edge nodes",
+          "relationship": "Primary chip foundry for Apple Silicon (A-series, M-series, S-series SoCs)",
           "criticality": "high",
           "revenue_pct": 18
         },
         {
           "ticker": "QCOM",
           "name": "Qualcomm Inc.",
-          "relationship": "Supplier of 5G baseband modem chips used in iPhone models pending full in-house modem transition",
+          "relationship": "Supplier of 5G modem chips used in iPhone lineup (transitional dependency as Apple develops in-house modems)",
           "criticality": "high",
-          "revenue_pct": 5
-        },
-        {
-          "ticker": "AVGO",
-          "name": "Broadcom Inc.",
-          "relationship": "Supplier of Wi-Fi, Bluetooth, and RF front-end components used across iPhone, iPad, and Mac product lines",
-          "criticality": "medium",
-          "revenue_pct": 4
+          "revenue_pct": 8
         },
         {
           "ticker": "HON",
           "name": "Honeywell International",
-          "relationship": "Supplier of specialty materials and sensors used in device manufacturing and environmental controls at production facilities",
+          "relationship": "Supplier of specialty glass materials and sensor components used in devices",
           "criticality": "low",
-          "revenue_pct": 1
+          "revenue_pct": 2
         },
         {
-          "ticker": "SKYH",
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "relationship": "Supplier of Wi-Fi, Bluetooth, and RF wireless connectivity chips for iPhone and Mac",
+          "criticality": "high",
+          "revenue_pct": 7
+        },
+        {
+          "ticker": "SWKS",
           "name": "Skyworks Solutions",
-          "relationship": "Supplier of RF analog semiconductors and front-end modules critical for iPhone cellular connectivity",
+          "relationship": "Supplier of RF front-end modules and amplifiers for iPhone cellular connectivity",
           "criticality": "medium",
-          "revenue_pct": 3
+          "revenue_pct": 5
         }
       ],
       "downstream": [
         {
           "ticker": "GOOG",
           "name": "Alphabet Inc.",
-          "relationship": "Pays Apple an estimated $15\u201320B annually as default search engine partner on iOS/Safari, a major Services revenue contributor",
+          "relationship": "Pays Apple an estimated $15-20B+ annually to remain default search engine on iOS/Safari (TAC revenue)",
           "criticality": "high",
-          "revenue_pct": 5
+          "revenue_pct": 9
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com Inc.",
-          "relationship": "Major distributor of Apple hardware via Amazon marketplace and a top app/subscription partner on the App Store",
-          "criticality": "medium",
-          "revenue_pct": 3
-        },
-        {
-          "ticker": "T",
-          "name": "AT&T Inc.",
-          "relationship": "Major U.S. carrier partner distributing iPhone through subsidized plans and device installment programs",
-          "criticality": "medium",
-          "revenue_pct": 4
-        },
-        {
-          "ticker": "VZ",
-          "name": "Verizon Communications",
-          "relationship": "Major U.S. carrier distributing iPhone; carrier promotions significantly drive consumer iPhone upgrade cycles",
+          "relationship": "Major retail distribution partner and app/services customer via Amazon Prime and AWS integrations on Apple platforms",
           "criticality": "medium",
           "revenue_pct": 4
         },
         {
           "ticker": "META",
           "name": "Meta Platforms Inc.",
-          "relationship": "Top App Store advertiser and revenue-sharing partner; pays Apple ~30% commission on in-app purchases and ads",
+          "relationship": "Major App Store customer and advertising platform participant; pays significant App Store commissions",
           "criticality": "medium",
-          "revenue_pct": 2
+          "revenue_pct": 3
         },
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "relationship": "Enterprise software partner and App Store participant; Microsoft 365 subscriptions on iOS generate meaningful App Store commission revenue",
-          "criticality": "low",
-          "revenue_pct": 1
+          "relationship": "Enterprise software partner and App Store customer; Office 365 and Azure integrations drive Mac and iPad enterprise adoption",
+          "criticality": "medium",
+          "revenue_pct": 3
+        },
+        {
+          "ticker": "T",
+          "name": "AT&T Inc.",
+          "relationship": "Major U.S. carrier distribution partner; subsidizes iPhone sales through carrier plans driving significant iPhone unit volume",
+          "criticality": "high",
+          "revenue_pct": 7
+        },
+        {
+          "ticker": "VZ",
+          "name": "Verizon Communications",
+          "relationship": "Major U.S. carrier distribution partner; iPhone device financing and bundling programs drive substantial retail sales volume",
+          "criticality": "high",
+          "revenue_pct": 7
         }
       ],
-      "supply_chain_summary": "Apple sits at the apex of a highly sophisticated consumer electronics supply chain, acting as a capital-light designer and marketer that outsources manufacturing to a concentrated network of Asian suppliers \u2014 most critically TSMC for silicon \u2014 while distributing globally through carriers, retailers, and its own direct channels. Its downstream is uniquely diversified across hardware end-consumers, enterprise customers, and a large and growing Services ecosystem where platform partners like Google and Meta generate substantial recurring revenue through licensing and commission arrangements."
+      "supply_chain_summary": "Apple sits at the center of a highly complex global supply chain, acting as a world-class product designer and brand owner that outsources manufacturing to specialized partners \u2014 most critically TSMC for leading-edge chips and Foxconn (Hon Hai) for final assembly \u2014 while distributing products through carriers, retail, and its own stores. On the downstream side, Apple's platform scale gives it significant leverage, generating substantial revenue from both device sales to end consumers via carrier partners and from services fees collected from major technology companies operating within the iOS ecosystem."
     },
     "MU": {
       "upstream": [
         {
           "ticker": "ASML",
-          "name": "ASML Holding",
-          "relationship": "Critical supplier of EUV and DUV lithography equipment essential for advanced DRAM and NAND node manufacturing",
+          "name": "ASML Holding N.V.",
+          "relationship": "Critical EUV and DUV lithography equipment supplier for advanced DRAM and NAND manufacturing",
           "criticality": "high",
           "revenue_pct": 18
         },
         {
           "ticker": "AMAT",
-          "name": "Applied Materials",
-          "relationship": "Major supplier of deposition, etch, and CMP wafer fabrication equipment used across DRAM and NAND production",
-          "criticality": "high",
-          "revenue_pct": 15
-        },
-        {
-          "ticker": "LRCX",
-          "name": "Lam Research",
-          "relationship": "Key supplier of etch and deposition equipment critical for 3D NAND stacking and advanced DRAM patterning",
+          "name": "Applied Materials Inc.",
+          "relationship": "Supplier of wafer fabrication equipment including deposition, etch, and CMP tools",
           "criticality": "high",
           "revenue_pct": 12
         },
         {
-          "ticker": "TOELY",
-          "name": "Tokyo Electron",
-          "relationship": "Supplier of wafer processing equipment including coaters, developers, and thermal processing systems",
-          "criticality": "medium",
-          "revenue_pct": 8
+          "ticker": "LRCX",
+          "name": "Lam Research Corporation",
+          "relationship": "Supplier of etch and deposition equipment critical for 3D NAND and DRAM stack manufacturing",
+          "criticality": "high",
+          "revenue_pct": 10
         },
         {
           "ticker": "ENTG",
-          "name": "Entegris",
-          "relationship": "Supplier of specialty chemicals, filtration systems, and advanced materials used in semiconductor fabrication processes",
+          "name": "Entegris Inc.",
+          "relationship": "Supplier of advanced materials, chemicals, and process solutions for semiconductor manufacturing",
           "criticality": "medium",
           "revenue_pct": 5
         },
         {
+          "ticker": "TOELY",
+          "name": "Tokyo Electron Limited",
+          "relationship": "Supplier of wafer processing equipment including coater/developers and thermal processing tools",
+          "criticality": "medium",
+          "revenue_pct": 7
+        },
+        {
           "ticker": "KLIC",
-          "name": "Kulicke and Soffa Industries",
-          "relationship": "Supplier of advanced packaging and bonding equipment used in HBM and other memory packaging processes",
+          "name": "Kulicke & Soffa Industries",
+          "relationship": "Supplier of advanced packaging and bonding equipment used in HBM and memory module assembly",
           "criticality": "low",
           "revenue_pct": 3
         }
@@ -333,47 +333,47 @@
         {
           "ticker": "NVDA",
           "name": "NVIDIA Corporation",
-          "relationship": "Major customer for High-Bandwidth Memory (HBM3/HBM3E) used in AI GPUs and accelerators; fastest-growing demand driver",
+          "relationship": "Major customer for High-Bandwidth Memory (HBM3/HBM3E) used in AI GPUs and accelerators",
           "criticality": "high",
           "revenue_pct": 15
         },
         {
           "ticker": "AAPL",
           "name": "Apple Inc.",
-          "relationship": "Significant customer for Low-Power DRAM (LPDDR) and NAND flash used in iPhones, iPads, and Macs",
-          "criticality": "high",
-          "revenue_pct": 13
-        },
-        {
-          "ticker": "AMZN",
-          "name": "Amazon.com Inc.",
-          "relationship": "Large cloud/hyperscaler customer purchasing server DRAM and SSDs for AWS data center infrastructure",
+          "relationship": "Significant customer for low-power DRAM (LPDDR) and NAND flash used in iPhones, iPads, and Macs",
           "criticality": "high",
           "revenue_pct": 10
         },
         {
-          "ticker": "MSFT",
-          "name": "Microsoft Corporation",
-          "relationship": "Hyperscaler customer consuming server DRAM and enterprise SSDs for Azure cloud and AI infrastructure buildout",
-          "criticality": "medium",
-          "revenue_pct": 8
+          "ticker": "AMZN",
+          "name": "Amazon.com Inc.",
+          "relationship": "Large cloud customer purchasing DRAM and enterprise SSDs for AWS data center infrastructure",
+          "criticality": "high",
+          "revenue_pct": 9
         },
         {
-          "ticker": "GOOGL",
-          "name": "Alphabet Inc.",
-          "relationship": "Hyperscaler customer purchasing HBM, server DRAM, and SSDs for Google Cloud and AI workloads",
+          "ticker": "MSFT",
+          "name": "Microsoft Corporation",
+          "relationship": "Cloud and AI infrastructure customer consuming DRAM modules and enterprise SSDs for Azure data centers",
           "criticality": "medium",
           "revenue_pct": 7
         },
         {
-          "ticker": "QCOM",
-          "name": "Qualcomm Incorporated",
-          "relationship": "Customer for LPDDR mobile DRAM paired with Snapdragon SoCs in smartphones and embedded applications",
+          "ticker": "DELL",
+          "name": "Dell Technologies Inc.",
+          "relationship": "OEM customer incorporating Micron DRAM and SSDs into servers, PCs, and storage solutions",
           "criticality": "medium",
           "revenue_pct": 6
+        },
+        {
+          "ticker": "QCOM",
+          "name": "Qualcomm Incorporated",
+          "relationship": "Customer for mobile DRAM and NAND used in smartphone reference designs and embedded applications",
+          "criticality": "medium",
+          "revenue_pct": 5
         }
       ],
-      "supply_chain_summary": "Micron Technology is a vertically integrated manufacturer of DRAM and NAND memory products, sitting mid-stack in the semiconductor supply chain with heavy capital equipment dependency on a small number of specialized tool suppliers such as ASML, Applied Materials, and Lam Research. On the demand side, Micron's revenue is driven by hyperscalers, AI accelerator vendors, and consumer electronics OEMs, with the AI-driven surge in HBM demand from NVIDIA increasingly becoming a critical growth vector."
+      "supply_chain_summary": "Micron Technology is a vertically integrated memory and storage manufacturer occupying a critical middle position in the semiconductor supply chain, heavily dependent on a concentrated group of capital equipment suppliers (ASML, AMAT, LRCX) for its fab operations. Its downstream exposure is increasingly skewed toward AI and cloud infrastructure customers, particularly NVIDIA for HBM, while also maintaining broad diversification across mobile, PC, automotive, and enterprise storage end markets."
     },
     "ARM": {
       "upstream": [
@@ -394,91 +394,84 @@
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "relationship": "Cloud infrastructure (Azure) for internal engineering, simulation, and development workloads",
+          "relationship": "Cloud infrastructure (Azure) for internal R&D, simulation, and collaboration platforms",
           "criticality": "medium",
-          "revenue_pct": 4
+          "revenue_pct": 3
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "relationship": "Google Cloud used for internal compute workloads and AI/ML development tooling",
+          "criticality": "low",
+          "revenue_pct": 2
         },
         {
           "ticker": "ANSS",
           "name": "ANSYS Inc.",
-          "relationship": "Simulation and modeling software used in chip architecture validation",
-          "criticality": "low",
-          "revenue_pct": 2
-        },
-        {
-          "ticker": "IBM",
-          "name": "IBM Corporation",
-          "relationship": "Enterprise software and services supporting internal R&D and IT infrastructure",
-          "criticality": "low",
-          "revenue_pct": 2
+          "relationship": "Simulation and modeling software used in chip architecture design and thermal analysis",
+          "criticality": "medium",
+          "revenue_pct": 3
         }
       ],
       "downstream": [
         {
-          "ticker": "AAPL",
-          "name": "Apple Inc.",
-          "relationship": "Largest ARM architecture licensee; uses ARM-based custom silicon (A-series, M-series) across all major product lines",
-          "criticality": "high",
-          "revenue_pct": 25
-        },
-        {
           "ticker": "QCOM",
           "name": "Qualcomm Inc.",
-          "relationship": "Major ARM architecture licensee for Snapdragon mobile and PC SoCs; significant royalty contributor",
+          "relationship": "Major ARM architecture licensee for mobile, automotive, and PC SoC designs",
           "criticality": "high",
           "revenue_pct": 11
         },
         {
-          "ticker": "NVDA",
-          "name": "NVIDIA Corporation",
-          "relationship": "ARM architecture licensee for Grace CPU and embedded products; also attempted ARM acquisition in 2022",
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "relationship": "Strategic ARM architecture licensee powering all Apple Silicon (M-series, A-series chips); reported ~25% of ARM royalty revenue",
           "criticality": "high",
-          "revenue_pct": 10
+          "revenue_pct": 24
         },
         {
-          "ticker": "MEDI",
-          "name": "MediaTek Inc.",
-          "relationship": "ARM licensee for mobile, IoT, and smart TV SoCs; large volume royalty contributor across mid-range devices",
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "relationship": "ARM licensee for Grace CPU and embedded GPU platforms; also major strategic investor",
           "criticality": "high",
-          "revenue_pct": 9
+          "revenue_pct": 6
+        },
+        {
+          "ticker": "MRVL",
+          "name": "Marvell Technology Inc.",
+          "relationship": "ARM licensee for custom data center and networking silicon designs",
+          "criticality": "medium",
+          "revenue_pct": 4
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com Inc.",
-          "relationship": "ARM architecture licensee for Graviton cloud server CPUs and Inferentia/Trainium AI chips deployed at massive scale in AWS",
-          "criticality": "medium",
-          "revenue_pct": 7
-        },
-        {
-          "ticker": "INTC",
-          "name": "Intel Corporation",
-          "relationship": "ARM licensee for certain IoT and mobile product lines; competitive but licensing relationship exists for specific segments",
-          "criticality": "medium",
-          "revenue_pct": 4
+          "relationship": "ARM licensee for custom Graviton and Trainium cloud chips deployed at massive scale in AWS",
+          "criticality": "high",
+          "revenue_pct": 8
         }
       ],
-      "supply_chain_summary": "ARM Holdings occupies a unique and highly leveraged position as the dominant IP licensor in the semiconductor industry, sitting upstream of virtually every major chip designer by providing the foundational CPU and GPU architectures upon which their products are built. Unlike traditional chip companies, ARM's 'fabless IP' model means its upstream dependencies are primarily EDA software vendors and cloud infrastructure rather than physical materials, while its downstream revenue is driven by royalties and licensing fees from a broad ecosystem of semiconductor companies, OEMs, and cloud providers who collectively ship billions of ARM-based chips annually."
+      "supply_chain_summary": "ARM sits at the apex of the global semiconductor IP value chain, licensing its CPU, GPU, and system architectures to virtually every major chip designer rather than manufacturing silicon itself, making it uniquely dependent on the health of fabless semiconductor and OEM ecosystems downstream. Its upstream dependencies are relatively lightweight, centered on EDA software vendors like Cadence and Synopsys that enable IP design and verification, giving ARM an asset-light but highly leverage business model where downstream royalty volumes are the dominant revenue driver."
     },
     "MRVL": {
       "upstream": [
         {
           "ticker": "TSM",
-          "name": "Taiwan Semiconductor Manufacturing Company",
-          "relationship": "Primary foundry for advanced node chip fabrication (5nm, 4nm, 3nm process nodes)",
+          "name": "Taiwan Semiconductor Manufacturing Co.",
+          "relationship": "Primary foundry partner for advanced node chip fabrication (5nm, 7nm, 3nm)",
           "criticality": "high",
           "revenue_pct": 35
         },
         {
           "ticker": "ASML",
           "name": "ASML Holding",
-          "relationship": "EUV lithography equipment supplier to TSMC enabling Marvell's advanced node production (indirect dependency)",
+          "relationship": "EUV/DUV lithography equipment supplier to foundry partners; indirect but critical process dependency",
           "criticality": "high",
-          "revenue_pct": 0
+          "revenue_pct": 5
         },
         {
           "ticker": "ARMH",
           "name": "Arm Holdings",
-          "relationship": "Processor IP licensor for ARM-based CPU cores used in Marvell's OCTEON and ThunderX SoC platforms",
+          "relationship": "CPU IP core licensor for processor and SoC architectures",
           "criticality": "high",
           "revenue_pct": 8
         },
@@ -492,59 +485,66 @@
         {
           "ticker": "SNPS",
           "name": "Synopsys Inc.",
-          "relationship": "EDA tools and silicon IP provider used in design and physical implementation of Marvell ASICs",
+          "relationship": "EDA tools and silicon IP provider for chip design and physical implementation",
           "criticality": "medium",
           "revenue_pct": 4
         },
         {
-          "ticker": "AMKR",
-          "name": "Amkor Technology",
-          "relationship": "Advanced chip packaging and assembly/test services for Marvell semiconductor products",
-          "criticality": "medium",
-          "revenue_pct": 6
+          "ticker": "AMAT",
+          "name": "Applied Materials",
+          "relationship": "Semiconductor manufacturing equipment supplier to foundry and packaging partners",
+          "criticality": "low",
+          "revenue_pct": 2
         }
       ],
       "downstream": [
         {
           "ticker": "AMZN",
-          "name": "Amazon.com Inc.",
-          "relationship": "Major hyperscale data center customer; AWS uses Marvell custom ASICs (Trainium/Inferentia connectivity) and DPUs for cloud infrastructure",
+          "name": "Amazon.com / AWS",
+          "relationship": "Major custom ASIC (Trainium/Inferentia adjacent) and cloud networking chip customer; largest single end customer",
+          "criticality": "high",
+          "revenue_pct": 20
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet / Google",
+          "relationship": "Custom AI accelerator ASIC and data center networking chip customer",
           "criticality": "high",
           "revenue_pct": 15
         },
         {
-          "ticker": "GOOGL",
-          "name": "Alphabet Inc.",
-          "relationship": "Hyperscale customer for custom AI/ML silicon and data center networking chips",
+          "ticker": "MSFT",
+          "name": "Microsoft",
+          "relationship": "Cloud data center networking and custom silicon customer for Azure infrastructure",
           "criticality": "high",
           "revenue_pct": 10
         },
         {
-          "ticker": "META",
-          "name": "Meta Platforms Inc.",
-          "relationship": "Hyperscale data center customer for networking and custom ASIC silicon solutions",
+          "ticker": "CSCO",
+          "name": "Cisco Systems",
+          "relationship": "Customer for Ethernet switching, PHY, and networking semiconductor solutions",
           "criticality": "medium",
           "revenue_pct": 8
         },
         {
-          "ticker": "CSCO",
-          "name": "Cisco Systems Inc.",
-          "relationship": "Networking OEM customer using Marvell Ethernet controllers, PHYs, and switching silicon in routers and switches",
+          "ticker": "HPE",
+          "name": "Hewlett Packard Enterprise",
+          "relationship": "Customer for storage controllers, networking chips, and data center semiconductor solutions",
           "criticality": "medium",
-          "revenue_pct": 7
+          "revenue_pct": 6
         },
         {
-          "ticker": "MSFT",
-          "name": "Microsoft Corporation",
-          "relationship": "Azure hyperscale data center customer for cloud networking and infrastructure semiconductor solutions",
+          "ticker": "WDC",
+          "name": "Western Digital",
+          "relationship": "Customer for HDD and SSD storage controller SoCs and hard disk drive preamplifiers",
           "criticality": "medium",
           "revenue_pct": 7
         }
       ],
-      "supply_chain_summary": "Marvell Technology is a fabless semiconductor company that sits at the critical intersection of data center, cloud, and networking infrastructure, relying heavily on TSMC for leading-edge fabrication and ARM/EDA vendors for design IP while selling custom ASICs and standard semiconductor solutions to hyperscale cloud providers (Amazon, Google, Microsoft, Meta) and networking OEMs. Its strategic pivot toward AI-driven custom silicon and cloud data center connectivity positions it as a key enabler of next-generation infrastructure buildouts, with growing revenue concentration among a small number of high-value hyperscaler customers."
+      "supply_chain_summary": "Marvell Technology sits at a critical middle layer of the data infrastructure stack, fablessly designing advanced SoCs and ASICs that depend heavily on TSMC for leading-edge fabrication and ARM/EDA vendors for IP and design tools. Its downstream is increasingly dominated by hyperscale cloud providers (Amazon, Google, Microsoft) who are driving demand for custom AI accelerators and high-speed networking silicon, alongside traditional networking and storage OEMs, positioning Marvell as a key enabler of AI and cloud data center build-outs."
     }
   },
-  "supply_chain_last_updated": "2026-12-06",
+  "supply_chain_last_updated": "2026-12-13",
   "themes": [
     {
       "name": "AI Infrastructure",
